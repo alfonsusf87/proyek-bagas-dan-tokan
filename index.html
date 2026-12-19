@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyek Baru</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222222;
+            text-align: center;
+            margin: 0;
+            padding: 30px;
+        }
+
+        body.gelap {
+            background-color: #181818;
+            color: #f1f1f1;
+        }
+
+        .kartu {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 1px solid #dddddd;
+            border-radius: 10px;
+            padding: 24px;
+        }
+
+        body.gelap .kartu {
+            background-color: #242424;
+            border-color: #444444;
+        }
+
+        button {
+            padding: 10px 16px;
+            margin: 6px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="kartu">
+        <h1>Judul Proyek Baru</h1>
+        <p>Tulis deskripsi atau bagian awal websitemu di sini.</p>
+        <button onclick="sapa()">Sapa</button>
+        <button onclick="gantiTema()">Ganti Tema</button>
+    </div>
+
+    <script>
+        function sapa() {
+            alert("Halo! Proyek baru kita sudah jalan.");
+        }
+
+        function gantiTema() {
+            document.body.classList.toggle("gelap");
+        }
+    </script>
+</body>
+</html>
