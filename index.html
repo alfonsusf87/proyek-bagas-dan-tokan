@@ -1,64 +1,33 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyek Baru</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f8;
-            color: #222222;
-            text-align: center;
-            margin: 0;
-            padding: 30px;
-        }
-
-        body.gelap {
-            background-color: #181818;
-            color: #f1f1f1;
-        }
-
-        .kartu {
-            max-width: 500px;
-            margin: 0 auto;
-            background-color: #ffffff;
-            border: 1px solid #dddddd;
-            border-radius: 10px;
-            padding: 24px;
-        }
-
-        body.gelap .kartu {
-            background-color: #242424;
-            border-color: #444444;
-        }
-
-        button {
-            padding: 10px 16px;
-            margin: 6px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 14px;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perkenalan Diri - Nama Kamu</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="kartu">
-        <h1>Judul Proyek Baru</h1>
-        <p>Tulis deskripsi atau bagian awal websitemu di sini.</p>
-        <button onclick="sapa()">Sapa</button>
-        <button onclick="gantiTema()">Ganti Tema</button>
+  <main class="card">
+    <img src="foto.jpg" alt="Foto profil Nama Kamu" class="avatar" />
+
+    <h1>Halo, saya presiden biji 1</h1>
+    <p class="role">Pelajar / Mahasiswa / Web Developer Pemula</p>
+
+    <p class="bio">
+      Saya tertarik belajar pengembangan web, desain antarmuka, dan membuat proyek kecil
+      menggunakan HTML, CSS, dan GitHub.
+    </p>
+
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Git &amp; GitHub</span>
     </div>
 
-    <script>
-        function sapa() {
-            alert("Halo! Proyek baru kita sudah jalan.");
-        }
-
-        function gantiTema() {
-            document.body.classList.toggle("gelap");
-        }
-    </script>
+    <div class="links">
+      <a href="https://github.com/username-kamu" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="mailto:emailkamu@contoh.com">Email</a>
+    </div>
+  </main>
 </body>
 </html>
