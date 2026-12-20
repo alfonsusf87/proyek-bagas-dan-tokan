@@ -1,33 +1,64 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Perkenalan Diri - Nama Kamu</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bagaskara Store — Aset 3D & Apparel</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="card">
-    <img src="foto.jpg" alt="Foto profil Nama Kamu" class="avatar" />
 
-    <h1>Halo, Kami Bagas & Tokan</h1>
-    <p class="role">Pemula / Mahasiswa / Baru belajar Coding :D</p>
+  <!-- Navigasi -->
+  <header class="navbar">
+    <div class="logo">BAGASKARA</div>
+    <nav>
+      <a href="#katalog">Katalog</a>
+      <button id="cart-btn" class="cart-btn">Keranjang (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
 
-    <p class="bio">
-      Kami tertarik belajar pengembangan web, desain antarmuka, dan membuat proyek kecil
-      menggunakan HTML, CSS, dan GitHub.
-    </p>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Desain 3D Otomotif & Apparel</h1>
+    <p>Karya Bagaskara Ernesto — aset digital 3D mobil dan pakaian edisi terbatas.</p>
+    <a href="#katalog" class="btn-primary">Lihat Produk</a>
+  </section>
 
-    <div class="skills">
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>Git & amp; GitHub</span>
+  <!-- Filter & Katalog Produk -->
+  <main id="katalog" class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="semua">Semua</button>
+      <button class="filter-btn" data-category="3d">Aset 3D</button>
+      <button class="filter-btn" data-category="pakaian">Pakaian</button>
     </div>
 
-    <div class="links">
-      <a href="https://github.com/username-kamu" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="mailto:emailkamu@contoh.com">Email</a>
+    <div id="product-list" class="product-grid">
+      <!-- Daftar produk akan dimuat otomatis oleh script.js -->
     </div>
   </main>
+
+  <!-- Modal Keranjang Belanja -->
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Keranjang Belanja</h2>
+        <button id="close-cart" class="close-btn">&times;</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Total:</span>
+          <strong id="cart-total">Rp 0</strong>
+        </div>
+        <button id="checkout-btn" class="btn-primary full-width">Checkout via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 Bagaskara. Semua hak dilindungi.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
